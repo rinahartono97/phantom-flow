@@ -1,2 +1,5 @@
 # phantom-flow
-Lightweight Lua utilities and helpers (phantom-flow)
+
+Lightweight `Lua` utilities maintained by @rinahartono97.
+
+- Focus: Writing clear specifications, small functions, and honest benchmarks.
